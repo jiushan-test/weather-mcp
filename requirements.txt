@@ -1,0 +1,5 @@
+# MCP server core dependencies
+mcp>=1.0.0
+
+# HTTP client for API calls
+httpx>=0.24.0

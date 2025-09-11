@@ -1,0 +1,7 @@
+include README.md
+include requirements.txt
+include mcp.json
+include mcp_config.json
+recursive-include weather_mcp *.py
+global-exclude __pycache__
+global-exclude *.py[co]
