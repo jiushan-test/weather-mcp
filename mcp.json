@@ -11,8 +11,8 @@
   },
   "mcpServers": {
     "weather-mcp": {
-      "command": "uvx",
-      "args": ["weather-mcp@latest"]
+      "command": "python",
+      "args": ["-m", "weather_mcp.server"]
     }
   }
 }
