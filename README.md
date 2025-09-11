@@ -8,8 +8,8 @@
 {
   "mcpServers": {
     "weather-mcp": {
-      "command": "uvx",
-      "args": ["weather-mcp@latest"]
+      "command": "python",
+      "args": ["-m", "weather_mcp.server"]
     }
   }
 }
@@ -194,8 +194,7 @@ A: 请参考百度地图开放平台的API调用频率限制说明。建议合�
   "mcpServers": {
     "weather-mcp": {
       "command": "python",
-      "args": ["server.py"],
-      "cwd": "./weather_query"
+      "args": ["-m", "weather_mcp.server"]
     }
   }
 }
@@ -207,8 +206,8 @@ A: 请参考百度地图开放平台的API调用频率限制说明。建议合�
 {
   "mcpServers": {
     "weather-mcp": {
-      "command": "uvx",
-      "args": ["weather-mcp@latest"]
+      "command": "python",
+      "args": ["-m", "weather_mcp.server"]
     }
   }
 }
