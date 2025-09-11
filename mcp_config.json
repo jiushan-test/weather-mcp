@@ -2,8 +2,7 @@
   "mcpServers": {
     "weather-mcp": {
       "command": "python",
-      "args": ["server.py"],
-      "cwd": "./weather_query"
+      "args": ["-m", "weather_mcp.server"]
     }
   }
 }
